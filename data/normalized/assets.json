@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-04T14:59:17+08:00",
+  "policy": {
+    "requiresCredit": true,
+    "acceptedLicenses": [
+      "CC0-1.0",
+      "CC-BY-4.0",
+      "CC-BY-SA-4.0",
+      "PD",
+      "licensed"
+    ],
+    "prohibited": [
+      "unlicensed third-party images",
+      "images presented as historical artefacts without evidence"
+    ],
+    "notes": {
+      "en": "No third-party images are included in this phase. Future assets must record creator, source URL, licence, licence URL, access date, modifications, and alt text.",
+      "zh-Hans": "本阶段不包含任何第三方图片。未来添加素材时，必须记录创作者、来源网址、许可协议、许可网址、访问日期、修改说明与替代文本。"
+    }
+  },
+  "assets": []
+}

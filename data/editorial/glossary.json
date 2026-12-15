@@ -1,0 +1,783 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-04",
+  "translationStatus": "revised-unreviewed",
+  "note": {
+    "en": "Preferred bilingual forms used by the Phase 3E editorial revision. Names follow the normalized archive; Greek script is not present in that archive and is therefore null rather than invented.",
+    "zh-Hans": "第三阶段编辑修订所用的双语名称表。名称以规范档案为准；档案未收录希腊文原名，因此相应字段为空，未自行补写。"
+  },
+  "constellations": [
+    {
+      "id": "aries",
+      "en": "Aries",
+      "zh": "白羊座",
+      "latin": "Aries",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "IAU abbreviation Ari; genitive Arietis.",
+        "zh-Hans": "IAU 缩写 Ari；属格 Arietis。"
+      }
+    },
+    {
+      "id": "taurus",
+      "en": "Taurus",
+      "zh": "金牛座",
+      "latin": "Taurus",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "IAU abbreviation Tau; genitive Tauri.",
+        "zh-Hans": "IAU 缩写 Tau；属格 Tauri。"
+      }
+    },
+    {
+      "id": "gemini",
+      "en": "Gemini",
+      "zh": "双子座",
+      "latin": "Gemini",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "IAU abbreviation Gem; genitive Geminorum.",
+        "zh-Hans": "IAU 缩写 Gem；属格 Geminorum。"
+      }
+    },
+    {
+      "id": "cancer",
+      "en": "Cancer",
+      "zh": "巨蟹座",
+      "latin": "Cancer",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "IAU abbreviation Cnc; genitive Cancri.",
+        "zh-Hans": "IAU 缩写 Cnc；属格 Cancri。"
+      }
+    },
+    {
+      "id": "leo",
+      "en": "Leo",
+      "zh": "狮子座",
+      "latin": "Leo",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "IAU abbreviation Leo; genitive Leonis.",
+        "zh-Hans": "IAU 缩写 Leo；属格 Leonis。"
+      }
+    },
+    {
+      "id": "virgo",
+      "en": "Virgo",
+      "zh": "处女座",
+      "latin": "Virgo",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "IAU abbreviation Vir; genitive Virginis.",
+        "zh-Hans": "IAU 缩写 Vir；属格 Virginis。"
+      }
+    },
+    {
+      "id": "libra",
+      "en": "Libra",
+      "zh": "天秤座",
+      "latin": "Libra",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "IAU abbreviation Lib; genitive Librae.",
+        "zh-Hans": "IAU 缩写 Lib；属格 Librae。"
+      }
+    },
+    {
+      "id": "scorpius",
+      "en": "Scorpius",
+      "zh": "天蝎座",
+      "latin": "Scorpius",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "IAU abbreviation Sco; genitive Scorpii.",
+        "zh-Hans": "IAU 缩写 Sco；属格 Scorpii。"
+      }
+    },
+    {
+      "id": "sagittarius",
+      "en": "Sagittarius",
+      "zh": "射手座（人马座）",
+      "latin": "Sagittarius",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "IAU abbreviation Sgr; genitive Sagittarii.",
+        "zh-Hans": "IAU 缩写 Sgr；属格 Sagittarii。"
+      }
+    },
+    {
+      "id": "capricornus",
+      "en": "Capricornus",
+      "zh": "摩羯座",
+      "latin": "Capricornus",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "IAU abbreviation Cap; genitive Capricorni.",
+        "zh-Hans": "IAU 缩写 Cap；属格 Capricorni。"
+      }
+    },
+    {
+      "id": "aquarius",
+      "en": "Aquarius",
+      "zh": "水瓶座",
+      "latin": "Aquarius",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "IAU abbreviation Aqr; genitive Aquarii.",
+        "zh-Hans": "IAU 缩写 Aqr；属格 Aquarii。"
+      }
+    },
+    {
+      "id": "pisces",
+      "en": "Pisces",
+      "zh": "双鱼座",
+      "latin": "Pisces",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "IAU abbreviation Psc; genitive Piscium.",
+        "zh-Hans": "IAU 缩写 Psc；属格 Piscium。"
+      }
+    }
+  ],
+  "characters": [
+    {
+      "id": "aegipan",
+      "en": "Aegipan",
+      "zh": "埃癸潘",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "amalthea",
+      "en": "Amalthea",
+      "zh": "阿玛尔忒亚",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "aphrodite",
+      "en": "Aphrodite",
+      "zh": "阿佛洛狄忒",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "apollo",
+      "en": "Apollo",
+      "zh": "阿波罗",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "artemis",
+      "en": "Artemis / Diana",
+      "zh": "阿耳忒弥斯（狄安娜）",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "aselli",
+      "en": "Aselli",
+      "zh": "阿塞利（两头驴）",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "astraea",
+      "en": "Maiden / Dike",
+      "zh": "少女与狄刻",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "carcinus",
+      "en": "The Crab",
+      "zh": "螃蟹（Carcinus）",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "castor",
+      "en": "Castor",
+      "zh": "卡斯托耳",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "cecrops",
+      "en": "Cecrops",
+      "zh": "刻克洛普斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "chiron",
+      "en": "Chiron",
+      "zh": "喀戎",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "chrysomallus",
+      "en": "Golden-Fleeced Ram",
+      "zh": "金羊毛公羊",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "crotus",
+      "en": "Crotus",
+      "zh": "克罗托斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "demeter",
+      "en": "Demeter",
+      "zh": "得墨忒耳",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "deucalion",
+      "en": "Deucalion",
+      "zh": "丢卡利翁",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "dionysus",
+      "en": "Dionysus",
+      "zh": "狄俄尼索斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "erigone",
+      "en": "Erigone",
+      "zh": "厄里戈涅",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "eros",
+      "en": "Eros",
+      "zh": "厄洛斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "eupheme",
+      "en": "Eupheme",
+      "zh": "欧斐墨",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "europa",
+      "en": "Europa",
+      "zh": "欧罗巴",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "gaia",
+      "en": "Gaia / Terra",
+      "zh": "大地",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "ganymede",
+      "en": "Ganymede",
+      "zh": "伽倪墨得斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "helle",
+      "en": "Helle",
+      "zh": "赫勒",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "hera",
+      "en": "Hera",
+      "zh": "赫拉",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "herakles",
+      "en": "Heracles",
+      "zh": "赫拉克勒斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "hyades",
+      "en": "Hyades",
+      "zh": "许阿得斯姊妹（毕星团）",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "hydra",
+      "en": "Hydra",
+      "zh": "勒耳那九头蛇",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "icarius",
+      "en": "Icarius",
+      "zh": "伊卡里俄斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "io",
+      "en": "Io",
+      "zh": "伊俄",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "muses",
+      "en": "Muses",
+      "zh": "缪斯女神",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "nemean_lion",
+      "en": "Nemean Lion",
+      "zh": "涅墨亚狮子",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "nephele",
+      "en": "Nephele",
+      "zh": "涅斐勒",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "orion",
+      "en": "Orion",
+      "zh": "俄里翁",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "pan",
+      "en": "Pan",
+      "zh": "潘",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "phrixus",
+      "en": "Phrixus",
+      "zh": "佛里克索斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "pleiades",
+      "en": "Pleiades",
+      "zh": "普勒阿得斯姊妹（昴星团）",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "polydeuces",
+      "en": "Polydeuces",
+      "zh": "波吕丢刻斯（Pollux）",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "poseidon",
+      "en": "Poseidon",
+      "zh": "波塞冬",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "scorpion",
+      "en": "Scorpion",
+      "zh": "天蝎",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "themis",
+      "en": "Themis",
+      "zh": "忒弥斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "tyche",
+      "en": "Tyche",
+      "zh": "堤喀",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "typhon",
+      "en": "Typhon",
+      "zh": "堤丰",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "zeus",
+      "en": "Zeus",
+      "zh": "宙斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "ino",
+      "en": "Ino",
+      "zh": "伊诺",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "athamas",
+      "en": "Athamas",
+      "zh": "阿塔玛斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "aeetes",
+      "en": "Aeetes",
+      "zh": "埃厄忒斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "berenice_ii",
+      "en": "Berenice II",
+      "zh": "贝勒尼基二世",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    },
+    {
+      "id": "tros",
+      "en": "Tros",
+      "zh": "特洛斯",
+      "greek": null,
+      "alternates": [],
+      "notes": {
+        "en": "Chinese form follows the normalized character record; Greek script is not recorded in the archive.",
+        "zh-Hans": "中文名依据规范人物记录；档案未收录希腊文原名。"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "en": "constellation",
+      "zh": "星座",
+      "notes": {
+        "en": "The IAU sky region unless stated otherwise.",
+        "zh-Hans": "除特别说明外，指 IAU 划定的天区。"
+      }
+    },
+    {
+      "en": "zodiac sign",
+      "zh": "黄道宫位",
+      "notes": {
+        "en": "A 30-degree ecliptic sector in Western tropical astrology; not the same as an IAU constellation region.",
+        "zh-Hans": "西方回归黄道占星学中按黄经 30 度划分的区间，不等同于 IAU 星座天区。"
+      }
+    },
+    {
+      "en": "catasterism",
+      "zh": "升天（置于群星）",
+      "notes": {
+        "en": "The narrative act of placing a figure among the stars.",
+        "zh-Hans": "把某一形象置于群星之中的叙事行为。"
+      }
+    },
+    {
+      "en": "right ascension",
+      "zh": "赤经",
+      "notes": {
+        "en": "Celestial longitude measured in hours for the J2000 frame.",
+        "zh-Hans": "J2000 坐标框架中以小时计量的赤道经度。"
+      }
+    },
+    {
+      "en": "declination",
+      "zh": "赤纬",
+      "notes": {
+        "en": "Celestial latitude measured in degrees.",
+        "zh-Hans": "以度计量的赤道纬度。"
+      }
+    },
+    {
+      "en": "apparent magnitude",
+      "zh": "视星等",
+      "notes": {
+        "en": "A logarithmic brightness scale; smaller numbers are brighter.",
+        "zh-Hans": "对数亮度标度，数值越小越亮。"
+      }
+    },
+    {
+      "en": "spectral type",
+      "zh": "光谱型",
+      "notes": {
+        "en": "Stellar classification from spectral features.",
+        "zh-Hans": "依据光谱特征划分的恒星类型。"
+      }
+    },
+    {
+      "en": "stick figure",
+      "zh": "连线图形",
+      "notes": {
+        "en": "A traditional pattern of connecting stars; not an IAU boundary.",
+        "zh-Hans": "连接恒星的传统图形，并非 IAU 边界。"
+      }
+    },
+    {
+      "en": "primary source",
+      "zh": "原始文献",
+      "notes": {
+        "en": "Ancient text or its scholarly edition, used as evidence rather than summary.",
+        "zh-Hans": "作为证据而非综述使用的古代文本或其学术版本。"
+      }
+    },
+    {
+      "en": "secondary source",
+      "zh": "二手研究",
+      "notes": {
+        "en": "Modern summary or reference work that interprets primary evidence.",
+        "zh-Hans": "解释原始材料的现代综述或参考著作。"
+      }
+    },
+    {
+      "en": "variant",
+      "zh": "异说",
+      "notes": {
+        "en": "A competing ancient or later account, retained separately.",
+        "zh-Hans": "彼此竞争的古代或后世说法，单独保留。"
+      }
+    },
+    {
+      "en": "translation revision",
+      "zh": "译文修订稿",
+      "notes": {
+        "en": "Chinese edited from the verified content but not yet specialist-reviewed.",
+        "zh-Hans": "依据已核验内容编辑、尚待专家审阅的中文文本。"
+      }
+    }
+  ]
+}

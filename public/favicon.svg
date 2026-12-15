@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ASTRA MYTHOS star mark">
+  <rect width="64" height="64" rx="14" fill="#05070f"/>
+  <circle cx="32" cy="32" r="22" fill="none" stroke="#6d7fb8" stroke-opacity=".45" stroke-width=".8"/>
+  <path d="M32 8l4.2 19.8L56 32l-19.8 4.2L32 56l-4.2-19.8L8 32l19.8-4.2L32 8z" fill="#e7c27a"/>
+  <circle cx="32" cy="32" r="3.2" fill="#fff2c8"/>
+</svg>
