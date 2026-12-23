@@ -8,7 +8,9 @@
     "build": "tsc --noEmit && vite build",
     "postbuild": "node scripts/copy-404.mjs",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test:cards": "node --experimental-strip-types --test scripts/card-mechanics.test.mjs",
+    "test": "npm run test:cards"
   },
   "dependencies": {
     "react": "^19.3.1",
