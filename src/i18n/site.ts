@@ -14,6 +14,7 @@ export const SITE_COPY = {
   navArchive: { en: 'Mythology Archive', 'zh-Hans': '神话档案' },
   navConnections: { en: 'Myth Connections', 'zh-Hans': '神话关系' },
   navLab: { en: 'Astronomy Lab', 'zh-Hans': '天文学实验室' },
+  navCards: { en: 'Zodiac Cards', 'zh-Hans': '星座卡牌' },
   navAbout: { en: 'About the Project', 'zh-Hans': '项目介绍' },
   footerTagline: {
     en: 'An interactive journey through stars and myths.',

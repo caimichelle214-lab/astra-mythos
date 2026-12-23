@@ -17,6 +17,7 @@
 .site-header__inner {
   position: relative;
   display: flex;
+  width: min(1340px, calc(100% - 48px));
   min-height: 82px;
   align-items: center;
   justify-content: space-between;
@@ -168,7 +169,7 @@
   transform: translateY(-5px) rotate(-45deg);
 }
 
-@media (max-width: 1180px) {
+@media (max-width: 1360px) {
   :root {
     --site-header-height: 75px;
   }
@@ -255,5 +256,58 @@
   .site-header__actions .nav-toggle {
     width: 40px;
     height: 40px;
+  }
+}
+
+/* Compact header for narrow phones, where the brand and language controls
+   otherwise compete for the available width. */
+@media (max-width: 480px) {
+  .site-header__inner {
+    gap: 8px;
+  }
+
+  .brand {
+    gap: 8px;
+    min-width: 0;
+  }
+
+  .brand__mark {
+    width: 32px;
+    height: 32px;
+  }
+
+  .brand__copy {
+    min-width: 0;
+  }
+
+  .brand__title {
+    font-size: 0.82rem;
+    letter-spacing: 0.1em;
+  }
+
+  .brand__subtitle {
+    display: none;
+  }
+
+  .site-header__actions {
+    gap: 6px;
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 360px) {
+  .brand__mark {
+    width: 26px;
+    height: 26px;
+  }
+
+  .brand__title {
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+  }
+
+  .site-header__actions .language-toggle {
+    transform: scale(0.9);
+    transform-origin: right center;
   }
 }

@@ -11,6 +11,7 @@ import { ConstellationPage } from './pages/ConstellationPage';
 import { MythologyPage } from './pages/MythologyPage';
 import { ConnectionsPage } from './pages/ConnectionsPage';
 import { AboutPage } from './pages/AboutPage';
+import { ZodiacCardsPage } from './pages/ZodiacCardsPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 function ScrollManager() {
@@ -72,6 +73,7 @@ export default function App() {
           <Route path="/mythology" element={<MythologyPage />} />
           <Route path="/connections" element={<ConnectionsPage />} />
           <Route path="/astronomy-lab" element={<AstronomyLabPage />} />
+          <Route path="/zodiac-cards" element={<ZodiacCardsPage />} />
           <Route path="/about" element={<AboutPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Routes>

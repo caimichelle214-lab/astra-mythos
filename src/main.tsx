@@ -13,6 +13,7 @@ import './styles/map.css';
 import './styles/detail.css';
 import './styles/mythology.css';
 import './styles/lab.css';
+import './styles/cards.css';
 
 const routerBasename = import.meta.env.BASE_URL.replace(/\/$/, '') || undefined;
 

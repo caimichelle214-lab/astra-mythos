@@ -9,6 +9,7 @@ const NAVIGATION = [
   { to: '/mythology', key: 'navArchive' },
   { to: '/connections', key: 'navConnections' },
   { to: '/astronomy-lab', key: 'navLab' },
+  { to: '/zodiac-cards', key: 'navCards' },
   { to: '/about', key: 'navAbout' },
 ] as const;
 
