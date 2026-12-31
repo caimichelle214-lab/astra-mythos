@@ -29,8 +29,8 @@ export const UI_COPY = {
   },
   selectPrompt: { en: 'Select a constellation', 'zh-Hans': '选择一个星座' },
   selectHint: {
-    en: 'Hover to preview. Click a figure or label to read its introduction.',
-    'zh-Hans': '悬停预览；点击图形或标签查看简介。',
+    en: 'Hover to preview. Click a figure, star, or label to view its details below.',
+    'zh-Hans': '悬停预览；点击图形、星点或标签，在下方查看星座详情。',
   },
   selected: { en: 'Selected constellation', 'zh-Hans': '已选星座' },
   openProfile: { en: 'Open full profile', 'zh-Hans': '打开完整档案' },
