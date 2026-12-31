@@ -1,7 +1,8 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { MapInfoPanel } from '../components/map/MapInfoPanel';
+import { ConstellationDetail } from '../components/detail/ConstellationDetail';
 import { ZodiacMap } from '../components/map/ZodiacMap';
-import { loadMapData } from '../data/loaders';
+import { loadDetailData } from '../data/loaders';
 import { useAsyncData } from '../hooks/useAsyncData';
 import { useLanguage } from '../i18n/LanguageContext';
 import { useCopy } from '../i18n/ui';
@@ -19,18 +20,42 @@ function MapLoading() {
 export function MapPage() {
   const t = useCopy();
   const { language } = useLanguage();
-  const { status, data, error, retry } = useAsyncData(loadMapData);
+  const { status, data, error, retry } = useAsyncData(loadDetailData);
   const [selectedId, setSelectedId] = useState<string | null>(null);
+  const detailsRef = useRef<HTMLElement | null>(null);
 
   const profiles = data?.constellations.constellations ?? [];
   const selectedProfile =
     profiles.find((profile) => profile.id === selectedId) ?? null;
+
+  const selectedEditorial = selectedProfile
+    ? data?.editorial.constellations[selectedProfile.id] ?? null
+    : null;
 
   const liveMessage = selectedProfile
     ? language === 'zh-Hans'
       ? `已选星座：${selectedProfile.iau.nameZh}`
       : `Selected constellation: ${selectedProfile.iau.name}`
     : '';
+
+  useEffect(() => {
+    if (!selectedId) {
+      return;
+    }
+    const target = detailsRef.current;
+    if (!target) {
+      return;
+    }
+    const reduceMotion =
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false;
+    const frame = window.requestAnimationFrame(() => {
+      target.scrollIntoView({
+        behavior: reduceMotion ? 'auto' : 'smooth',
+        block: 'start',
+      });
+    });
+    return () => window.cancelAnimationFrame(frame);
+  }, [selectedId]);
 
   return (
     <main id="main" className="page map-page">
@@ -85,6 +110,17 @@ export function MapPage() {
             onClear={() => setSelectedId(null)}
           />
         </div>
+
+        {status === 'success' && selectedProfile && selectedEditorial ? (
+          <section
+            ref={detailsRef}
+            id="constellation-details"
+            className="map-details"
+            aria-label={t('selected')}
+          >
+            <ConstellationDetail profile={selectedProfile} data={data} mode="inline" />
+          </section>
+        ) : null}
 
       </div>
     </main>
