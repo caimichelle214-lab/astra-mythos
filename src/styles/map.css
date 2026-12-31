@@ -114,6 +114,17 @@
   padding-top: 18px;
 }
 
+.map-details {
+  margin-top: clamp(36px, 5vw, 64px);
+  padding-top: clamp(26px, 4vw, 42px);
+  border-top: 1px solid var(--line);
+  scroll-margin-top: calc(var(--site-header-height) + 20px);
+}
+
+.map-details > .detail-hero {
+  margin-top: 0;
+}
+
 .map-stage-panel {
   position: relative;
   width: 100%;
@@ -829,6 +840,11 @@
 
   .map-info {
     padding: 18px;
+  }
+
+  .map-details {
+    margin-top: 30px;
+    padding-top: 22px;
   }
 
   .map-error {
