@@ -1,4 +1,3 @@
-import { useNavigate } from 'react-router-dom';
 import {
   useCallback,
   useEffect,
@@ -47,7 +46,6 @@ interface DragState {
   startView: ViewTransform;
   moved: boolean;
   pressedConstellationId: string | null;
-  pressedStarHip: number | null;
 }
 
 interface PinchState {
@@ -136,7 +134,6 @@ export function ZodiacMap({
   selectedId,
   onSelect,
 }: ZodiacMapProps) {
-  const navigate = useNavigate();
   const t = useCopy();
   const { language } = useLanguage();
   const stageRef = useRef<HTMLDivElement | null>(null);
@@ -424,12 +421,6 @@ export function ZodiacMap({
       target?.closest?.('[data-constellation-id]') ?? null;
     const pressedConstellationId =
       pressedTarget?.getAttribute('data-constellation-id') ?? null;
-    const starHipAttribute = pressedTarget?.getAttribute('data-star-hip');
-    const pressedStarHip =
-      starHipAttribute !== null && starHipAttribute !== undefined
-        ? Number(starHipAttribute)
-        : null;
-
     event.currentTarget.setPointerCapture(event.pointerId);
     pointersRef.current.set(event.pointerId, {
       x: event.clientX,
@@ -449,7 +440,6 @@ export function ZodiacMap({
         startView: { ...viewRef.current },
         moved: false,
         pressedConstellationId,
-        pressedStarHip,
       };
       pinchRef.current = null;
     } else if (pointersRef.current.size === 2) {
@@ -569,7 +559,6 @@ export function ZodiacMap({
       const moved = drag?.moved ?? false;
       const wasPinch = pinchGestureRef.current;
       const pressedConstellationId = drag?.pressedConstellationId ?? null;
-      const pressedStarHip = drag?.pressedStarHip ?? null;
       dragRef.current = null;
       pinchGestureRef.current = false;
       setIsDragging(false);
@@ -583,14 +572,7 @@ export function ZodiacMap({
         !wasPinch &&
         pressedConstellationId
       ) {
-        if (pressedStarHip !== null) {
-          const targetProfile = constellationById.get(pressedConstellationId);
-          if (targetProfile) {
-            navigate(targetProfile.route);
-          }
-        } else {
-          onSelect(pressedConstellationId);
-        }
+        onSelect(pressedConstellationId);
       }
     } else if (pointersRef.current.size === 1) {
       const [pointerId, position] = [...pointersRef.current.entries()][0];
@@ -601,7 +583,6 @@ export function ZodiacMap({
         startView: { ...viewRef.current },
         moved: false,
         pressedConstellationId: null,
-        pressedStarHip: null,
       };
     }
   };
